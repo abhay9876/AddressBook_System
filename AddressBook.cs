@@ -10,7 +10,7 @@ namespace AddressBookSystem
 {
     class AddressBook
     {
-        private List<Contacts> contact;
+        public List<Contacts> contact;
 
         public AddressBook()
         {
