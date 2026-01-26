@@ -12,6 +12,12 @@ namespace AddressBookSystem
             AddressBook book = new AddressBook();
             book.AddContact();
 
+            // UC -3
+            Console.WriteLine("Enter The Person First Name Which Details You Want to Edit");
+            string first = Console.ReadLine();
+            book.EditContact(first);
+
+
         }
     }
 }
