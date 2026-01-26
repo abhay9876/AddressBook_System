@@ -7,6 +7,11 @@ namespace AddressBookSystem
         {
             Console.WriteLine("=============  Welcome to Address Book =============");
 
+
+            // UC -2
+            AddressBook book = new AddressBook();
+            book.AddContact();
+
         }
     }
 }
