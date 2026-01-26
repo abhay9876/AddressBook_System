@@ -170,5 +170,34 @@ namespace AddressBookSystem
         }
 
 
+        public void SortByCity()
+        {
+            contact.Sort((a, b) => a.City.CompareTo(b.City));
+
+            Console.WriteLine("Sorted by City:");
+            foreach (var p in contact)
+                Console.WriteLine(p);
+        }
+
+        public void SortByState()
+        {
+            contact.Sort((a, b) => a.State.CompareTo(b.State));
+
+            Console.WriteLine("Sorted by State:");
+            foreach (var p in contact)
+                Console.WriteLine(p);
+        }
+
+        public void SortByZip()
+        {
+            contact.Sort((a, b) => a.Zip.CompareTo(b.Zip));
+
+            Console.WriteLine("Sorted by Zip:");
+            foreach (var p in contact)
+                Console.WriteLine(p);
+        }
+
+
+
     }
 }
