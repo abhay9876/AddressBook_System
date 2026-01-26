@@ -1,0 +1,51 @@
+/*Ability to add a new
+Contact to Address Book
+- Use Console to add person details from
+AddressBookMain class
+- Use Object Oriented Concepts to manage
+relationship between AddressBook and Contact
+Person*/
+
+namespace AddressBookSystem
+{
+    class AddressBook
+    {
+        private List<Contacts> contact;
+
+        public AddressBook()
+        {
+            contact = new List<Contacts>();
+        }
+
+        public void AddContact()
+        {
+            Contacts c = new Contacts();
+            Console.WriteLine("Enter First Name : ");
+            c.First = Console.ReadLine();
+
+            Console.WriteLine("Enter Last Name : ");
+            c.Last = Console.ReadLine();
+
+            Console.WriteLine("Enter Address : ");
+            c.Address = Console.ReadLine();
+
+            Console.WriteLine("Enter City : ");
+            c.City = Console.ReadLine();
+
+            Console.WriteLine("Enter State : ");
+            c.State = Console.ReadLine();
+
+            Console.WriteLine("Enter Zip : ");
+            c.Zip = Console.ReadLine();
+
+            Console.WriteLine("Enter Phone : ");
+            c.Phone = Convert.ToInt64(Console.ReadLine());
+
+            Console.WriteLine("Enter Email : ");
+            c.Email = Console.ReadLine();
+
+            contact.Add(c);
+            Console.WriteLine(" Contact Added ...");
+        }
+    }
+}
