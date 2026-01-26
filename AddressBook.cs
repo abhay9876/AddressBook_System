@@ -151,5 +151,24 @@ namespace AddressBookSystem
                     break;
             }
         }
+
+        /*Ability to sort the entries in the address book alphabetically by Person’s name - Use Console to sort person details by name 
+        - Use Collection Library for Sorting
+        - Override toString method to finally Print Person Entry in
+        Concole*/
+
+        public void SortByName()
+        {
+            contact.Sort((p1, p2) => p1.First.CompareTo(p2.First));
+
+            Console.WriteLine("Contacts sorted by Name: ");
+
+            foreach (var person in contact)
+            {
+                Console.WriteLine(person); // ToString() will Call Automatically
+            }
+        }
+
+
     }
 }
