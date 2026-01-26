@@ -69,5 +69,22 @@ namespace AddressBookSystem
                 Console.WriteLine("Contact Not Found...");
             }
         }
+
+        /*Ability to delete a person using person's name - Use Console to delete a person*/
+
+        public void DeleteContact(string name)
+        {
+            var person = contact.FirstOrDefault(c => c.First == name);
+
+            if (person != null)
+            {
+                contact.Remove(person);
+                Console.WriteLine("Contact Deleted...");
+            }
+            else
+            {
+                Console.WriteLine("Contact Not Found...");
+            }
+        }
     }
 }
