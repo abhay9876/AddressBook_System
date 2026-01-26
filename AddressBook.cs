@@ -47,5 +47,27 @@ namespace AddressBookSystem
             contact.Add(c);
             Console.WriteLine(" Contact Added ...");
         }
+
+
+        public void EditContact(string name)
+        {
+            var person = contact.FirstOrDefault(c => c.First == name);
+            if (person != null)
+            {
+                Console.Write("New Phone: ");
+                person.Phone = Convert.ToInt64(Console.ReadLine());
+
+                Console.WriteLine("Contact Updated!");
+
+                Console.Write("New Email: ");
+                person.Email = Console.ReadLine();
+
+                Console.WriteLine("Contact Updated...");
+            }
+            else
+            {
+                Console.WriteLine("Contact Not Found...");
+            }
+        }
     }
 }
