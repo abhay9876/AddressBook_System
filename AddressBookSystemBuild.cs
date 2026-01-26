@@ -50,6 +50,17 @@ namespace AddressBookSystem
             dict.ViewByState(s);
 
 
+            // UC -10
+            Console.Write("Enter City to get count: ");
+            string c1 = Console.ReadLine();
+            dict.CountByCity(c1);
+
+            Console.Write("Enter State to get count: ");
+            string s1 = Console.ReadLine();
+            dict.CountByState(s1);
+
+
+
         }
     }
 }
