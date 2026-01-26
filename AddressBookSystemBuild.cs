@@ -39,6 +39,17 @@ namespace AddressBookSystem
             dict.SearchByState(state);
 
 
+
+            // UC -9
+            Console.Write("Enter City: ");
+            string c = Console.ReadLine();
+            dict.ViewByCity(c);
+
+            Console.Write("Enter State: ");
+            string s = Console.ReadLine();
+            dict.ViewByState(s);
+
+
         }
     }
 }
