@@ -22,6 +22,9 @@ namespace AddressBookSystem
             string name = Console.ReadLine();
             book.DeleteContact(name);
 
+            // UC -5
+            book.AddMultipleContact();
+
 
         }
     }
