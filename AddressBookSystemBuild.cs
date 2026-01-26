@@ -17,6 +17,11 @@ namespace AddressBookSystem
             string first = Console.ReadLine();
             book.EditContact(first);
 
+            // UC -4
+            Console.WriteLine("Enter The Person First Name Which Details You Want to Delete");
+            string name = Console.ReadLine();
+            book.DeleteContact(name);
+
 
         }
     }
