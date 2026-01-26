@@ -12,6 +12,8 @@ namespace AddressBookSystem
     {
         public List<Contacts> contact;
 
+        AddressDictionary ad = new AddressDictionary();
+
         public AddressBook()
         {
             contact = new List<Contacts>();
@@ -53,6 +55,8 @@ namespace AddressBookSystem
             c.Email = Console.ReadLine();
 
             contact.Add(c);
+            ad.AddPersonToMaps(c);
+
             Console.WriteLine(" Contact Added ...");
         }
 
@@ -138,6 +142,7 @@ namespace AddressBookSystem
                 c.Email = Console.ReadLine();
 
                 contact.Add(c);
+                ad.AddPersonToMaps(c);
                 Console.WriteLine(" Contact Added ...");
                 Console.Write("Do you want to add another person ? (Y/N): ");
                 string choice = Console.ReadLine().ToUpper();
