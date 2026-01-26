@@ -8,6 +8,10 @@ namespace AddressBookSystem
     {
         Dictionary<string, AddressBook> addressBooks = new Dictionary<string, AddressBook>();
 
+        // UC -9
+        Dictionary<string, List<Contacts>> cityMap = new Dictionary<string, List<Contacts>>();
+        Dictionary<string, List<Contacts>> stateMap = new Dictionary<string, List<Contacts>>();
+
         public void AddAddressBook()
         {
             Console.Write("Enter Address Book Name: ");
@@ -81,5 +85,51 @@ Book - Search Result can show multiple person in the city or state*/
             if (!found)
                 Console.WriteLine("Person Not Found ...");
         }
+
+
+        /*Ability to view Persons by City or State Maintain Dictionary of City and Person as well as State and Person 
+        Use Collection Library to maintain Dictionary*/
+        public void AddPersonToMaps(Contacts person)
+        {
+            // City
+            if (!cityMap.ContainsKey(person.City))
+                cityMap[person.City] = new List<Contacts>();
+
+            cityMap[person.City].Add(person);
+
+            // State
+            if (!stateMap.ContainsKey(person.State))
+                stateMap[person.State] = new List<Contacts>();
+
+            stateMap[person.State].Add(person);
+        }
+
+        public void ViewByCity(string city)
+        {
+            if (cityMap.ContainsKey(city))
+            {
+                foreach (var p in cityMap[city])
+                    Console.WriteLine(p.First + " " + p.Last);
+            }
+            else
+            {
+                Console.WriteLine("Persons Not Found...");
+            }
+        }
+
+        public void ViewByState(string state)
+        {
+            if (stateMap.ContainsKey(state))
+            {
+                foreach (var p in stateMap[state])
+                    Console.WriteLine(p.First + " " + p.Last);
+            }
+            else
+            {
+                Console.WriteLine("Persons Not Found...");
+            }
+        }
+
+
     }
 }
