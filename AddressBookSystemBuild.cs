@@ -29,6 +29,15 @@ namespace AddressBookSystem
             AddressDictionary dict = new AddressDictionary();
             dict.AddAddressBook();
 
+            // UC -8
+            Console.Write("Enter City: ");
+            string city = Console.ReadLine();
+            dict.SearchByCity(city);
+
+            Console.Write("Enter State: ");
+            string state = Console.ReadLine();
+            dict.SearchByState(state);
+
 
         }
     }
