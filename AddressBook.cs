@@ -86,5 +86,51 @@ namespace AddressBookSystem
                 Console.WriteLine("Contact Not Found...");
             }
         }
+
+
+        /*Ability to add multiple
+     person to Address Book
+     - Use Console to add person details one at a time
+     - Use Collection Class to maintain multiple
+     contact persons in Address Book*/
+        public void AddMultipleContact()
+        {
+            while (true)
+            {
+                Contacts c = new Contacts();
+
+                Console.WriteLine("Enter First Name : ");
+                c.First = Console.ReadLine();
+
+                Console.WriteLine("Enter Last Name : ");
+                c.Last = Console.ReadLine();
+
+                Console.WriteLine("Enter Address : ");
+                c.Address = Console.ReadLine();
+
+                Console.WriteLine("Enter City : ");
+                c.City = Console.ReadLine();
+
+                Console.WriteLine("Enter State : ");
+                c.State = Console.ReadLine();
+
+                Console.WriteLine("Enter Zip : ");
+                c.Zip = Console.ReadLine();
+
+                Console.WriteLine("Enter Phone : ");
+                c.Phone = Convert.ToInt64(Console.ReadLine());
+
+                Console.WriteLine("Enter Email : ");
+                c.Email = Console.ReadLine();
+
+                contact.Add(c);
+                Console.WriteLine(" Contact Added ...");
+                Console.Write("Do you want to add another person ? (Y/N): ");
+                string choice = Console.ReadLine().ToUpper();
+
+                if (choice != "Y")
+                    break;
+            }
+        }
     }
 }
