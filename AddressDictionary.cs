@@ -130,6 +130,35 @@ Book - Search Result can show multiple person in the city or state*/
             }
         }
 
+        /*Ability to get number
+            of contact persons i.e. count by City or State - Search Result will show count by city and by state*/
+
+        public void CountByCity(string city)
+        {
+            if (cityMap.ContainsKey(city))
+            {
+                int count = cityMap[city].Count;
+                Console.WriteLine("Total persons in : " + city + " --->  " + count);
+            }
+            else
+            {
+                Console.WriteLine("Persons Not Found...");
+            }
+        }
+
+        public void CountByState(string state)
+        {
+            if (stateMap.ContainsKey(state))
+            {
+                int count = stateMap[state].Count;
+                Console.WriteLine("Total persons in : " + state + " ---> " + count);
+            }
+            else
+            {
+                Console.WriteLine("Persons Not Found...");
+            }
+        }
+
 
     }
 }
