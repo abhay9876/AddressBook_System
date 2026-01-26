@@ -35,5 +35,51 @@ namespace AddressBookSystem
             Console.WriteLine("Address Book Not found.");
             return null;
         }
+
+
+        /*Ability to search Person in a City or State across the multiple Address
+Book - Search Result can show multiple person in the city or state*/
+
+        public void SearchByCity(string city)
+        {
+            bool found = false;
+
+            foreach (var book in addressBooks.Values)
+            {
+                foreach (var person in book.contact)
+                {
+                    if (person.City.Equals(city, StringComparison.OrdinalIgnoreCase))
+                    {
+                        Console.WriteLine(person.First + " " + person.Last + "  :  " + person.City);
+                        found = true;
+                    }
+                }
+            }
+
+            if (!found)
+            {
+                Console.WriteLine("Person Not Found ...");
+            }
+        }
+
+        public void SearchByState(string state)
+        {
+            bool found = false;
+
+            foreach (var book in addressBooks.Values)
+            {
+                foreach (var person in book.contact)
+                {
+                    if (person.State.Equals(state, StringComparison.OrdinalIgnoreCase))
+                    {
+                        Console.WriteLine(person.First + " " + person.Last + " : " + person.State);
+                        found = true;
+                    }
+                }
+            }
+
+            if (!found)
+                Console.WriteLine("Person Not Found ...");
+        }
     }
 }
