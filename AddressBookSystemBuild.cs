@@ -25,6 +25,10 @@ namespace AddressBookSystem
             // UC -5
             book.AddMultipleContact();
 
+            // UC -6
+            AddressDictionary dict = new AddressDictionary();
+            dict.AddAddressBook();
+
 
         }
     }
