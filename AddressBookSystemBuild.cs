@@ -60,6 +60,10 @@ namespace AddressBookSystem
             dict.CountByState(s1);
 
 
+            // UC -11
+            book.SortByName();
+
+
 
         }
     }
