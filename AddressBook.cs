@@ -26,6 +26,14 @@ namespace AddressBookSystem
             Console.WriteLine("Enter Last Name : ");
             c.Last = Console.ReadLine();
 
+            // UC -7 No Duplcate Entry
+
+            if (contact.Contains(c))
+            {
+                Console.WriteLine(" Person already exists...");
+                return;
+            }
+
             Console.WriteLine("Enter Address : ");
             c.Address = Console.ReadLine();
 
@@ -104,6 +112,12 @@ namespace AddressBookSystem
 
                 Console.WriteLine("Enter Last Name : ");
                 c.Last = Console.ReadLine();
+
+                if (contact.Contains(c))
+                {
+                    Console.WriteLine(" Person already exists...");
+                    return;
+                }
 
                 Console.WriteLine("Enter Address : ");
                 c.Address = Console.ReadLine();
