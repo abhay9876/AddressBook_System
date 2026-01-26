@@ -38,5 +38,10 @@ namespace AddressBookSystem
 
         }
 
+        public override string ToString()
+        {
+            return First + " " + Last + " , " + Address + " , " + City + " , " + State + " , " + Zip + " , " + Phone + " , " + Email;
+        }
+
     }
 }
