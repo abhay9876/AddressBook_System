@@ -64,6 +64,13 @@ namespace AddressBookSystem
             book.SortByName();
 
 
+            // UC -12
+            book.SortByCity();
+            book.SortByState();
+            book.SortByZip();
+
+
+
 
         }
     }
